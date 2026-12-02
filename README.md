@@ -25,3 +25,20 @@ Python basics, object-oriented programming, modular programming, problem solving
 
 ## About me
 Industrial Chemist learning to code. [LinkedIn](https://www.linkedin.com/in/yusuf-binlawal-495960197)
+
+## Featured project: Snake Xenzia 🐍
+
+A retro Nokia-style snake game built with Python and Tkinter (`snake.py`).
+
+**Features**
+- Arrow-key controls
+- Score counter
+- Snake speeds up as you eat
+- Wraps around the screen edges, like the original Nokia game
+- Self-collision detection with a Game Over screen
+- Press SPACE to restart
+
+**What I practised**
+Object-oriented programming (classes and methods), event handling, a game loop with `root.after()`, and drawing on a Tkinter canvas.
+
+**Run it**
